@@ -5,7 +5,14 @@ Je transforme la donnée (études, enquêtes, données de match) en outils clair
 
 🔧 **Python** (pandas, NumPy) · **SQL** · **Streamlit** · **Plotly** · **Matplotlib** · **Statistiques d'enquête** (pondération, khi²) · **Web scraping** · **Wyscout**
 
-### 📊 Projets
+### 🎬 Projet phare : [CineMango](https://cinemango.fr)
+
+Application web de suivi de films et séries, **en production** : bibliothèque et listes personnelles, suivi d'épisodes, suivi des stars et de leurs prochaines sorties, abonnés et fil d'activité, données **TMDB**.
+Stack **Laravel** · **React / TypeScript** (Inertia) · **Tailwind** · **Docker** · interface trilingue FR / EN / ID.
+
+👉 **[cinemango.fr](https://cinemango.fr)**
+
+### 📊 Autres projets
 
 - **[etude-iptv-2024](https://github.com/amwakaa/etude-iptv-2024)** — Dashboard **Streamlit** sur la consommation illicite d'IPTV en France (open data **Arcom 2024**) : nettoyage, **redressement par raking**, tris pondérés et khi², filtres dynamiques, export PDF. 👉 [Voir l'app en ligne](https://etude-iptv-2024.streamlit.app/)
 - **[projet-fbbp](https://github.com/amwakaa/projet-fbbp)** — Analyse de performance d'un club de **National** à partir de données **Wyscout** (anonymisées) : tableaux de bord **Streamlit** (xG, PPDA, phases de jeu, profils joueurs).
